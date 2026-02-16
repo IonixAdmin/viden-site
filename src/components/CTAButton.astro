@@ -1,0 +1,32 @@
+---
+interface Props {
+  variant?: "primary" | "outline" | "nav";
+  href?: string;
+  class?: string;
+}
+
+const {
+  variant = "primary",
+  href = "#contato",
+  class: className,
+} = Astro.props;
+
+const baseClasses =
+  "inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-accent-400 focus:ring-offset-2";
+
+const variantClasses: Record<string, string> = {
+  primary:
+    "bg-accent-500 text-primary-900 hover:bg-accent-400 px-6 py-3 text-base",
+  outline:
+    "border-2 border-accent-500 text-accent-400 hover:bg-accent-500 hover:text-primary-900 px-6 py-3 text-base",
+  nav:
+    "bg-accent-500 text-primary-900 hover:bg-accent-400 px-4 py-2 text-sm",
+};
+---
+
+<a
+  href={href}
+  class:list={[baseClasses, variantClasses[variant], className]}
+>
+  <slot>Fale Conosco</slot>
+</a>
