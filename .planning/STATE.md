@@ -5,32 +5,33 @@
 See: .planning/PROJECT.md (updated 2026-02-16)
 
 **Core value:** PMEs devem entender em segundos o que a Viden faz e sentir confianca suficiente para entrar em contato.
-**Current focus:** Phase 1 - Fundacao Tecnica (COMPLETE)
+**Current focus:** Phase 2 - Navegacao & Hero
 
 ## Current Position
 
-Phase: 1 of 5 (Fundacao Tecnica)
-Plan: 3 of 3 in current phase
-Status: Phase complete
-Last activity: 2026-02-16 - Completed 01-03-PLAN.md
+Phase: 2 of 5 (Navegacao & Hero)
+Plan: 1 of 2 in current phase
+Status: In progress
+Last activity: 2026-02-16 - Completed 02-01-PLAN.md
 
-Progress: [██████░░░░] ~20% (3/~15 estimated total plans)
+Progress: [████████░░] ~27% (4/~15 estimated total plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
+- Total plans completed: 4
 - Average duration: 2min
-- Total execution time: 6min
+- Total execution time: 8min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-fundacao-tecnica | 3/3 | 6min | 2min |
+| 02-navegacao-hero | 1/2 | 2min | 2min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (3min), 01-02 (1min), 01-03 (2min)
+- Last 5 plans: 01-01 (3min), 01-02 (1min), 01-03 (2min), 02-01 (2min)
 - Trend: stable fast
 
 *Updated after each plan completion*
@@ -51,6 +52,9 @@ Recent decisions affecting current work:
 - [01-02]: BaseLayout as standard page wrapper with title/description props
 - [01-03]: TypeScript data files with exported interfaces as single source of truth for content
 - [01-03]: Route pages use BaseLayout wrapper with section content in slot
+- [02-01]: CTAButton uses anchor tag (not button) since all CTAs navigate to sections
+- [02-01]: Three CTA variants (primary, outline, nav) cover all site placement needs
+- [02-01]: Scroll spy rootMargin -20% 0px -70% 0px activates near top of viewport
 
 ### Pending Todos
 
@@ -64,5 +68,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-16
-Stopped at: Completed 01-03-PLAN.md (Phase 01 complete)
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None
