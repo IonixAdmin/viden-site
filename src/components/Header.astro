@@ -1,11 +1,6 @@
 ---
-const navLinks = [
-  { href: "#hero", label: "Home" },
-  { href: "#servicos", label: "Servicos" },
-  { href: "#sobre", label: "Quem Somos" },
-  { href: "#equipe", label: "Equipe" },
-  { href: "#contato", label: "Contato" },
-];
+import CTAButton from "./CTAButton.astro";
+import { navLinks } from "../data/navigation";
 ---
 
 <header class="sticky top-0 z-50 bg-primary-500/95 backdrop-blur-sm shadow-md">
@@ -18,17 +13,19 @@ const navLinks = [
       {navLinks.map((link) => (
         <a
           href={link.href}
-          class="text-sm font-medium text-neutral-200 hover:text-accent-400 transition-colors"
+          class="nav-link text-sm font-medium text-neutral-200 hover:text-accent-400 transition-colors"
         >
           {link.label}
         </a>
       ))}
+      <CTAButton variant="nav">Fale Conosco</CTAButton>
     </nav>
 
-    <!-- Mobile menu button placeholder -->
+    <!-- Mobile menu button -->
     <button
       class="md:hidden text-white p-2"
       aria-label="Abrir menu"
+      aria-expanded="false"
       id="mobile-menu-btn"
     >
       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -36,4 +33,73 @@ const navLinks = [
       </svg>
     </button>
   </div>
+
+  <!-- Mobile menu panel -->
+  <div id="mobile-menu" class="hidden md:hidden bg-primary-600 border-t border-primary-400">
+    <nav class="max-w-container mx-auto px-spacing-container py-4 flex flex-col gap-3">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="mobile-nav-link text-sm font-medium text-neutral-200 hover:text-accent-400 transition-colors py-2"
+        >
+          {link.label}
+        </a>
+      ))}
+      <div class="pt-2">
+        <CTAButton variant="primary" class="w-full text-center">Fale Conosco</CTAButton>
+      </div>
+    </nav>
+  </div>
 </header>
+
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+      const isOpen = !mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden");
+      menuBtn.setAttribute("aria-expanded", String(!isOpen));
+    });
+
+    // Close menu when clicking a nav link
+    const mobileLinks = mobileMenu.querySelectorAll(".mobile-nav-link");
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  // Scroll spy
+  const sections = document.querySelectorAll("section[id]");
+  const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+
+  if (sections.length > 0 && navLinks.length > 0) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute("id");
+            navLinks.forEach((link) => {
+              const href = link.getAttribute("href");
+              if (href === `#${id}`) {
+                link.classList.add("text-accent-400");
+                link.classList.remove("text-neutral-200");
+              } else {
+                link.classList.remove("text-accent-400");
+                link.classList.add("text-neutral-200");
+              }
+            });
+          }
+        });
+      },
+      { rootMargin: "-20% 0px -70% 0px" }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  }
+</script>
