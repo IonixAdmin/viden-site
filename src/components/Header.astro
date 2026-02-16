@@ -1,0 +1,39 @@
+---
+const navLinks = [
+  { href: "#hero", label: "Home" },
+  { href: "#servicos", label: "Servicos" },
+  { href: "#sobre", label: "Quem Somos" },
+  { href: "#equipe", label: "Equipe" },
+  { href: "#contato", label: "Contato" },
+];
+---
+
+<header class="sticky top-0 z-50 bg-primary-500/95 backdrop-blur-sm shadow-md">
+  <div class="max-w-container mx-auto px-spacing-container flex items-center justify-between h-16">
+    <a href="/" class="font-heading text-2xl font-bold text-white tracking-wide">
+      VIDEN
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          class="text-sm font-medium text-neutral-200 hover:text-accent-400 transition-colors"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- Mobile menu button placeholder -->
+    <button
+      class="md:hidden text-white p-2"
+      aria-label="Abrir menu"
+      id="mobile-menu-btn"
+    >
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
