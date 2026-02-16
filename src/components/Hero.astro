@@ -1,0 +1,29 @@
+---
+import CTAButton from "./CTAButton.astro";
+import { heroMetrics } from "../data/metrics";
+---
+
+<section id="hero" class="py-section bg-primary-500 text-white">
+  <div class="max-w-container mx-auto px-spacing-container text-center">
+    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4 max-w-4xl mx-auto">
+      Sua empresa merece crescer com estrategia e seguranca
+    </h1>
+    <p class="text-lg md:text-xl text-neutral-200 max-w-2xl mx-auto mb-8">
+      Consultoria empresarial especializada em PMEs. Diagnosticamos, planejamos
+      e executamos para transformar desafios em resultados concretos.
+    </p>
+    <CTAButton variant="primary" class="mb-12">Fale Conosco</CTAButton>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 pt-12 border-t border-white/20">
+      {heroMetrics.map((metric) => (
+        <div>
+          <span class="font-heading text-3xl md:text-4xl font-bold text-accent-400">
+            {metric.value}
+          </span>
+          <p class="text-sm md:text-base text-neutral-200 mt-1">
+            {metric.label}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
