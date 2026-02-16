@@ -94,12 +94,12 @@
 | CONTACT-01 | Phase 4 | Pending |
 | CONTACT-02 | Phase 4 | Pending |
 | CONTACT-03 | Phase 4 | Pending |
-| TECH-01 | Phase 1 | Pending |
-| TECH-02 | Phase 1 | Pending |
+| TECH-01 | Phase 1 | Complete |
+| TECH-02 | Phase 1 | Complete |
 | TECH-03 | Phase 5 | Pending |
 | TECH-04 | Phase 5 | Pending |
 | TECH-05 | Phase 5 | Pending |
-| TECH-06 | Phase 1 | Pending |
+| TECH-06 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 22 total
@@ -108,4 +108,4 @@
 
 ---
 *Requirements defined: 2026-02-16*
-*Last updated: 2026-02-16 after roadmap creation*
+*Last updated: 2026-02-16 after Phase 1 completion*
