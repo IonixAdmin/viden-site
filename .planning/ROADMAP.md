@@ -13,7 +13,7 @@ Este roadmap entrega o site institucional da Viden Consulting em 5 fases, partin
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Fundacao Tecnica** - Projeto Astro configurado com Tailwind, layout base, design tokens e estrutura de rotas
-- [ ] **Phase 2: Navegacao & Hero** - Header fixo, hero com proposta de valor e CTAs visiveis em cada secao
+- [x] **Phase 2: Navegacao & Hero** - Header fixo, hero com proposta de valor e CTAs visiveis em cada secao
 - [ ] **Phase 3: Secoes de Conteudo** - Servicos, Sobre e Equipe com conteudo orientado ao cliente PME
 - [ ] **Phase 4: Social Proof & Contato** - Logos de clientes, depoimentos, cases, formulario de contato e WhatsApp
 - [ ] **Phase 5: Responsividade, SEO & Performance** - Design responsivo, meta tags, sitemap, Lighthouse > 90
@@ -48,8 +48,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Nav foundation: shared data, CTAButton, Header com mobile menu e scroll spy
-- [ ] 02-02-PLAN.md — Hero com headline, metricas e CTA; CTAs em cada secao
+- [x] 02-01: Nav foundation: shared data, CTAButton, Header com mobile menu e scroll spy
+- [x] 02-02: Hero com headline, metricas e CTA; CTAs em cada secao
 
 ### Phase 3: Secoes de Conteudo
 **Goal**: Visitante entende os servicos oferecidos, conhece a historia da Viden e ve os perfis da equipe com credenciais que geram confianca
@@ -108,7 +108,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundacao Tecnica | 3/3 | ✓ Complete | 2026-02-16 |
-| 2. Navegacao & Hero | 0/2 | Not started | - |
+| 2. Navegacao & Hero | 2/2 | ✓ Complete | 2026-02-16 |
 | 3. Secoes de Conteudo | 0/3 | Not started | - |
 | 4. Social Proof & Contato | 0/3 | Not started | - |
 | 5. Responsividade, SEO & Performance | 0/3 | Not started | - |

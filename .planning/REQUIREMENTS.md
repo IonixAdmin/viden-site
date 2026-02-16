@@ -7,10 +7,10 @@
 
 ### Hero & Navegacao
 
-- [ ] **HERO-01**: Visitante ve headline focada no problema do cliente PME e proposta de valor da Viden acima da dobra
-- [ ] **HERO-02**: Visitante ve numeros de impacto com placeholders editaveis (metricas reais adicionadas depois)
-- [ ] **NAV-01**: Header fixo com logo, links de navegacao e botao CTA "Fale Conosco"
-- [ ] **NAV-02**: CTA visivel e acessivel em cada secao do site
+- [x] **HERO-01**: Visitante ve headline focada no problema do cliente PME e proposta de valor da Viden acima da dobra
+- [x] **HERO-02**: Visitante ve numeros de impacto com placeholders editaveis (metricas reais adicionadas depois)
+- [x] **NAV-01**: Header fixo com logo, links de navegacao e botao CTA "Fale Conosco"
+- [x] **NAV-02**: CTA visivel e acessivel em cada secao do site
 
 ### Servicos
 
@@ -78,10 +78,10 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HERO-01 | Phase 2 | Pending |
-| HERO-02 | Phase 2 | Pending |
-| NAV-01 | Phase 2 | Pending |
-| NAV-02 | Phase 2 | Pending |
+| HERO-01 | Phase 2 | Complete |
+| HERO-02 | Phase 2 | Complete |
+| NAV-01 | Phase 2 | Complete |
+| NAV-02 | Phase 2 | Complete |
 | SERV-01 | Phase 3 | Pending |
 | SERV-02 | Phase 3 | Pending |
 | ABOUT-01 | Phase 3 | Pending |
@@ -108,4 +108,4 @@
 
 ---
 *Requirements defined: 2026-02-16*
-*Last updated: 2026-02-16 after Phase 1 completion*
+*Last updated: 2026-02-16 after Phase 2 completion*
