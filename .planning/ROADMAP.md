@@ -29,7 +29,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Rotas /servicos, /equipe e /contato existem e renderizam paginas distintas alem da home
   3. Design tokens da marca (cores, fontes, espacamento) estao definidos e aplicados via Tailwind
   4. Arquivos de dados tipados (services.ts, team.ts, clients.ts) existem com interfaces TypeScript e dados placeholder
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
 - [x] 01-01: Inicializacao do projeto Astro 5.x + Tailwind CSS v4
@@ -45,12 +45,11 @@ Plans:
   2. Hero exibe headline focada no problema do cliente PME e proposta de valor da Viden acima da dobra
   3. Numeros de impacto (placeholders editaveis) visiveis no hero transmitindo credibilidade
   4. Botao CTA visivel e acessivel em cada secao do site, levando a area de contato
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: Componente Nav com header fixo e navegacao
-- [ ] 02-02: Secao Hero com headline, metricas e CTA
-- [ ] 02-03: Sistema de CTAs recorrentes nas secoes
+- [ ] 02-01-PLAN.md — Nav foundation: shared data, CTAButton, Header com mobile menu e scroll spy
+- [ ] 02-02-PLAN.md — Hero com headline, metricas e CTA; CTAs em cada secao
 
 ### Phase 3: Secoes de Conteudo
 **Goal**: Visitante entende os servicos oferecidos, conhece a historia da Viden e ve os perfis da equipe com credenciais que geram confianca
@@ -109,7 +108,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Fundacao Tecnica | 3/3 | ✓ Complete | 2026-02-16 |
-| 2. Navegacao & Hero | 0/3 | Not started | - |
+| 2. Navegacao & Hero | 0/2 | Not started | - |
 | 3. Secoes de Conteudo | 0/3 | Not started | - |
 | 4. Social Proof & Contato | 0/3 | Not started | - |
 | 5. Responsividade, SEO & Performance | 0/3 | Not started | - |
