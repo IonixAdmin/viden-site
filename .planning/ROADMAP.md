@@ -60,12 +60,12 @@ Plans:
   2. Secao Sobre conta a historia e filosofia da Viden em tom profissional mas acessivel, sem jargao corporativo
   3. Perfil de cada socio visivel com foto (ou placeholder), nome, cargo, bio resumida e credenciais (KPMG, FGV, IBMEC, NYU)
   4. Todo o conteudo fala do problema do cliente antes de falar da Viden — linguagem orientada ao PME
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 03-01: Secao Servicos com cards e sub-servicos
-- [ ] 03-02: Secao Sobre com historia e filosofia
-- [ ] 03-03: Secao Equipe com perfis dos socios
+- [ ] 03-01-PLAN.md — ServicosSection com cards hierarquicos, icones Lucide e accordion de sub-servicos
+- [ ] 03-02-PLAN.md — SobreSection + EquipeSection com about.ts, blocos narrativos e grid de perfis
+- [ ] 03-03-PLAN.md — Integracao das secoes no index.astro e animacoes fade-in via Intersection Observer
 
 ### Phase 4: Social Proof & Contato
 **Goal**: Visitante ve provas de credibilidade (logos, depoimentos, cases) e tem multiplos caminhos para entrar em contato com a Viden
