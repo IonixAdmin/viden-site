@@ -1,0 +1,30 @@
+---
+import { about } from "../data/about";
+import CTAButton from "./CTAButton.astro";
+---
+
+<section id="sobre" class="py-section bg-neutral-100">
+  <div class="max-w-container mx-auto px-spacing-container">
+    <h2 class="font-heading text-3xl font-bold text-primary-500 text-center">
+      Quem Somos
+    </h2>
+    <p class="text-neutral-500 text-lg max-w-2xl mx-auto mt-2 text-center">
+      Experiencia de mercado a servico do seu negocio
+    </p>
+
+    <div class="max-w-3xl mx-auto mt-12 space-y-10">
+      {about.map((block) => (
+        <div data-animate>
+          <h3 class="font-heading text-xl font-bold text-primary-500 mb-3">
+            {block.title}
+          </h3>
+          <p class="text-neutral-600 leading-relaxed">{block.content}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mt-12">
+      <CTAButton variant="outline">Fale Conosco</CTAButton>
+    </div>
+  </div>
+</section>
