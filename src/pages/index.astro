@@ -2,6 +2,8 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import ServicosSection from "../components/ServicosSection.astro";
+import SobreSection from "../components/SobreSection.astro";
+import EquipeSection from "../components/EquipeSection.astro";
 import CTAButton from "../components/CTAButton.astro";
 ---
 
@@ -12,30 +14,10 @@ import CTAButton from "../components/CTAButton.astro";
   <ServicosSection />
 
   <!-- Sobre / Quem Somos -->
-  <section id="sobre" class="py-section bg-neutral-100">
-    <div class="max-w-container mx-auto px-spacing-container">
-      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
-        Quem Somos
-      </h2>
-      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
-      <div class="text-center mt-12">
-        <CTAButton variant="outline">Fale Conosco</CTAButton>
-      </div>
-    </div>
-  </section>
+  <SobreSection />
 
   <!-- Equipe -->
-  <section id="equipe" class="py-section">
-    <div class="max-w-container mx-auto px-spacing-container">
-      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
-        Nossa Equipe
-      </h2>
-      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
-      <div class="text-center mt-12">
-        <CTAButton variant="outline">Fale Conosco</CTAButton>
-      </div>
-    </div>
-  </section>
+  <EquipeSection />
 
   <!-- Clientes -->
   <section id="clientes" class="py-section bg-neutral-100">

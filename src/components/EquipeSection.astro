@@ -1,0 +1,98 @@
+---
+import { team } from "../data/team";
+import CTAButton from "./CTAButton.astro";
+
+function getInitials(name: string): string {
+  return name
+    .split(" ")
+    .map((part) => part.charAt(0))
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+}
+
+const initialsColors = [
+  "bg-primary-500",
+  "bg-accent-500",
+  "bg-primary-400",
+  "bg-primary-700",
+];
+---
+
+<section id="equipe" class="py-section">
+  <div class="max-w-container mx-auto px-spacing-container">
+    <h2 class="font-heading text-3xl font-bold text-primary-500 text-center">
+      Nossa Equipe
+    </h2>
+    <p class="text-neutral-500 text-lg max-w-2xl mx-auto mt-2 text-center">
+      Profissionais com experiencia comprovada em grandes instituicoes
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+      {team.map((member, index) => (
+        <div class="text-center" data-animate>
+          <div
+            class:list={[
+              initialsColors[index],
+              "w-20 h-20 rounded-full mx-auto mb-4 flex items-center justify-center",
+            ]}
+          >
+            <span class="text-white font-heading text-2xl font-bold">
+              {getInitials(member.name)}
+            </span>
+          </div>
+
+          <h3 class="font-heading text-lg font-bold text-primary-500">
+            {member.name}
+          </h3>
+          <p class="text-neutral-500 text-sm mb-3">{member.role}</p>
+
+          <div class="flex flex-wrap justify-center gap-1.5 mb-3">
+            {member.credentials.map((credential) => (
+              <span class="text-xs bg-primary-50 text-primary-500 px-2 py-0.5 rounded-full">
+                {credential}
+              </span>
+            ))}
+          </div>
+
+          <details class="group text-left">
+            <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden text-sm text-accent-500 font-medium text-center flex items-center justify-center gap-1">
+              Ver bio completa
+              <svg
+                class="w-4 h-4 transition-transform group-open:rotate-180"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </summary>
+            <p class="mt-2 text-sm text-neutral-600 leading-relaxed">
+              {member.bio}
+            </p>
+          </details>
+
+          {member.linkedin && (
+            <a
+              href={member.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block mt-2 text-accent-500 hover:text-accent-600 text-sm"
+            >
+              LinkedIn
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
+
+    <div class="text-center mt-12">
+      <CTAButton variant="outline">Fale Conosco</CTAButton>
+    </div>
+  </div>
+</section>
