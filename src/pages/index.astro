@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
+import ServicosSection from "../components/ServicosSection.astro";
 import CTAButton from "../components/CTAButton.astro";
 ---
 
@@ -8,17 +9,7 @@ import CTAButton from "../components/CTAButton.astro";
   <Hero />
 
   <!-- Servicos -->
-  <section id="servicos" class="py-section">
-    <div class="max-w-container mx-auto px-spacing-container">
-      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
-        Nossos Servicos
-      </h2>
-      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
-      <div class="text-center mt-12">
-        <CTAButton variant="outline">Fale Conosco</CTAButton>
-      </div>
-    </div>
-  </section>
+  <ServicosSection />
 
   <!-- Sobre / Quem Somos -->
   <section id="sobre" class="py-section bg-neutral-100">
