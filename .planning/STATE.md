@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-16)
 ## Current Position
 
 Phase: 1 of 5 (Fundacao Tecnica)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-02-16 - Completed 01-01-PLAN.md
+Last activity: 2026-02-16 - Completed 01-02-PLAN.md
 
-Progress: [███░░░░░░░] ~7% (1/~15 estimated total plans)
+Progress: [████░░░░░░] ~13% (2/~15 estimated total plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 3min
-- Total execution time: 3min
+- Total plans completed: 2
+- Average duration: 2min
+- Total execution time: 4min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-fundacao-tecnica | 1/3 | 3min | 3min |
+| 01-fundacao-tecnica | 2/3 | 4min | 2min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (3min)
-- Trend: starting
+- Last 5 plans: 01-01 (3min), 01-02 (1min)
+- Trend: accelerating
 
 *Updated after each plan completion*
 
@@ -46,6 +46,9 @@ Recent decisions affecting current work:
 - [Roadmap]: Conteudo desenvolvido inline com componentes (sem fase separada de content strategy) — copy refinado durante implementacao
 - [01-01]: Tailwind v4 via @tailwindcss/vite (not PostCSS) - aligns with Astro 5 Vite pipeline
 - [01-01]: Design tokens in CSS @theme block (Tailwind v4 native pattern) instead of JS config
+- [01-02]: Google Fonts via CDN link tags (not self-hosted) for v1 simplicity
+- [01-02]: Sticky header with backdrop-blur pattern established
+- [01-02]: BaseLayout as standard page wrapper with title/description props
 
 ### Pending Todos
 
@@ -59,5 +62,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-16
-Stopped at: Completed 01-01-PLAN.md
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None
