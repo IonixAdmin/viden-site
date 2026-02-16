@@ -5,33 +5,33 @@
 See: .planning/PROJECT.md (updated 2026-02-16)
 
 **Core value:** PMEs devem entender em segundos o que a Viden faz e sentir confianca suficiente para entrar em contato.
-**Current focus:** Phase 2 - Navegacao & Hero
+**Current focus:** Phase 2 - Navegacao & Hero (complete)
 
 ## Current Position
 
 Phase: 2 of 5 (Navegacao & Hero)
-Plan: 1 of 2 in current phase
-Status: In progress
-Last activity: 2026-02-16 - Completed 02-01-PLAN.md
+Plan: 2 of 2 in current phase
+Status: Phase complete
+Last activity: 2026-02-16 - Completed 02-02-PLAN.md
 
-Progress: [████████░░] ~27% (4/~15 estimated total plans)
+Progress: [██████████░░░░░░░░░░] ~33% (5/~15 estimated total plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
+- Total plans completed: 5
 - Average duration: 2min
-- Total execution time: 8min
+- Total execution time: 9min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-fundacao-tecnica | 3/3 | 6min | 2min |
-| 02-navegacao-hero | 1/2 | 2min | 2min |
+| 02-navegacao-hero | 2/2 | 3min | 1.5min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (3min), 01-02 (1min), 01-03 (2min), 02-01 (2min)
+- Last 5 plans: 01-01 (3min), 01-02 (1min), 01-03 (2min), 02-01 (2min), 02-02 (1min)
 - Trend: stable fast
 
 *Updated after each plan completion*
@@ -55,6 +55,9 @@ Recent decisions affecting current work:
 - [02-01]: CTAButton uses anchor tag (not button) since all CTAs navigate to sections
 - [02-01]: Three CTA variants (primary, outline, nav) cover all site placement needs
 - [02-01]: Scroll spy rootMargin -20% 0px -70% 0px activates near top of viewport
+- [02-02]: Hero headline uses problem/desire framing for PME audience
+- [02-02]: Metrics displayed statically (no counter animations per research anti-patterns)
+- [02-02]: Section CTA pattern: outline CTAButton at bottom of each content section
 
 ### Pending Todos
 
@@ -68,5 +71,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-16
-Stopped at: Completed 02-01-PLAN.md
+Stopped at: Completed 02-02-PLAN.md (Phase 02 complete)
 Resume file: None
