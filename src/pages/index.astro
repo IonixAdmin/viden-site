@@ -1,19 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import CTAButton from "../components/CTAButton.astro";
 ---
 
 <BaseLayout>
-  <!-- Hero -->
-  <section id="hero" class="py-section bg-primary-500 text-white">
-    <div class="max-w-container mx-auto px-spacing-container text-center">
-      <h1 class="font-heading text-4xl md:text-5xl font-bold mb-4">
-        Transformamos desafios em resultados
-      </h1>
-      <p class="text-lg text-neutral-200 max-w-2xl mx-auto">
-        Consultoria empresarial especializada em PMEs.
-      </p>
-    </div>
-  </section>
+  <Hero />
 
   <!-- Servicos -->
   <section id="servicos" class="py-section">
@@ -22,6 +14,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         Nossos Servicos
       </h2>
       <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+      <div class="text-center mt-12">
+        <CTAButton variant="outline">Fale Conosco</CTAButton>
+      </div>
     </div>
   </section>
 
@@ -32,6 +27,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         Quem Somos
       </h2>
       <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+      <div class="text-center mt-12">
+        <CTAButton variant="outline">Fale Conosco</CTAButton>
+      </div>
     </div>
   </section>
 
@@ -42,6 +40,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         Nossa Equipe
       </h2>
       <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+      <div class="text-center mt-12">
+        <CTAButton variant="outline">Fale Conosco</CTAButton>
+      </div>
     </div>
   </section>
 
@@ -52,6 +53,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         Nossos Clientes
       </h2>
       <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+      <div class="text-center mt-12">
+        <CTAButton variant="outline">Fale Conosco</CTAButton>
+      </div>
     </div>
   </section>
 
