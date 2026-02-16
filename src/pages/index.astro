@@ -1,17 +1,67 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+  <!-- Hero -->
+  <section id="hero" class="py-section bg-primary-500 text-white">
+    <div class="max-w-container mx-auto px-spacing-container text-center">
+      <h1 class="font-heading text-4xl md:text-5xl font-bold mb-4">
+        Transformamos desafios em resultados
+      </h1>
+      <p class="text-lg text-neutral-200 max-w-2xl mx-auto">
+        Consultoria empresarial especializada em PMEs.
+      </p>
+    </div>
+  </section>
+
+  <!-- Servicos -->
+  <section id="servicos" class="py-section">
+    <div class="max-w-container mx-auto px-spacing-container">
+      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
+        Nossos Servicos
+      </h2>
+      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+    </div>
+  </section>
+
+  <!-- Sobre / Quem Somos -->
+  <section id="sobre" class="py-section bg-neutral-100">
+    <div class="max-w-container mx-auto px-spacing-container">
+      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
+        Quem Somos
+      </h2>
+      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+    </div>
+  </section>
+
+  <!-- Equipe -->
+  <section id="equipe" class="py-section">
+    <div class="max-w-container mx-auto px-spacing-container">
+      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
+        Nossa Equipe
+      </h2>
+      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+    </div>
+  </section>
+
+  <!-- Clientes -->
+  <section id="clientes" class="py-section bg-neutral-100">
+    <div class="max-w-container mx-auto px-spacing-container">
+      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
+        Nossos Clientes
+      </h2>
+      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-section">
+    <div class="max-w-container mx-auto px-spacing-container">
+      <h2 class="font-heading text-3xl font-bold text-primary-500 mb-8 text-center">
+        Contato
+      </h2>
+      <p class="text-neutral-500 text-center">Conteudo em breve.</p>
+    </div>
+  </section>
+</BaseLayout>
