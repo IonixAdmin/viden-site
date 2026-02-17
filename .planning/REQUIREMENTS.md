@@ -14,18 +14,18 @@
 
 ### Servicos
 
-- [ ] **SERV-01**: Visitante ve 3 cards de servico (Consultoria, M&A, Treinamento) com descricao orientada a resultado
-- [ ] **SERV-02**: Cada card lista os sub-servicos oferecidos de forma clara
+- [x] **SERV-01**: Visitante ve 3 cards de servico (Consultoria, M&A, Treinamento) com descricao orientada a resultado
+- [x] **SERV-02**: Cada card lista os sub-servicos oferecidos de forma clara
 
 ### Sobre
 
-- [ ] **ABOUT-01**: Secao conta a historia e filosofia da Viden de forma humana e acessivel
-- [ ] **ABOUT-02**: Tom profissional mas acessivel — sem jargao corporativo pesado
+- [x] **ABOUT-01**: Secao conta a historia e filosofia da Viden de forma humana e acessivel
+- [x] **ABOUT-02**: Tom profissional mas acessivel — sem jargao corporativo pesado
 
 ### Equipe
 
-- [ ] **TEAM-01**: Perfil de cada socio com foto (ou placeholder), nome, cargo e bio resumida
-- [ ] **TEAM-02**: Credenciais e background profissional visiveis (KPMG, FGV, IBMEC, NYU etc.)
+- [x] **TEAM-01**: Perfil de cada socio com foto (ou placeholder), nome, cargo e bio resumida
+- [x] **TEAM-02**: Credenciais e background profissional visiveis (KPMG, FGV, IBMEC, NYU etc.)
 
 ### Social Proof
 
@@ -82,12 +82,12 @@
 | HERO-02 | Phase 2 | Complete |
 | NAV-01 | Phase 2 | Complete |
 | NAV-02 | Phase 2 | Complete |
-| SERV-01 | Phase 3 | Pending |
-| SERV-02 | Phase 3 | Pending |
-| ABOUT-01 | Phase 3 | Pending |
-| ABOUT-02 | Phase 3 | Pending |
-| TEAM-01 | Phase 3 | Pending |
-| TEAM-02 | Phase 3 | Pending |
+| SERV-01 | Phase 3 | Complete |
+| SERV-02 | Phase 3 | Complete |
+| ABOUT-01 | Phase 3 | Complete |
+| ABOUT-02 | Phase 3 | Complete |
+| TEAM-01 | Phase 3 | Complete |
+| TEAM-02 | Phase 3 | Complete |
 | PROOF-01 | Phase 4 | Pending |
 | PROOF-02 | Phase 4 | Pending |
 | PROOF-03 | Phase 4 | Pending |
@@ -108,4 +108,4 @@
 
 ---
 *Requirements defined: 2026-02-16*
-*Last updated: 2026-02-16 after Phase 2 completion*
+*Last updated: 2026-02-16 after Phase 3 completion*
